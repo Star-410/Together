@@ -1,6 +1,6 @@
 # Together — Terms of Service
 
-*Last updated 7 December 2026*
+*Last updated 8 December 2026*
 
 Together is a private Discord bot that Star runs for her own server, Star's Rebellion. It isn't offered anywhere else: if it's added to any other server, it leaves.
 
