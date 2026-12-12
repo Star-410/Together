@@ -1,6 +1,6 @@
 # Together — Terms of Service
 
-*Last updated 11 December 2026*
+*Last updated 13 December 2026*
 
 Together is a private Discord bot that Star runs for her own server, Star's Rebellion. It isn't offered anywhere else: if it's added to any other server, it leaves.
 
@@ -10,11 +10,7 @@ By using Together you agree to these terms, Discord's Terms of Service and Commu
 
 ## Avatars and names
 
-Only upload overlay avatars and choose names that you have the right to use and that follow the server's rules. Mods check every upload before it's shown, and can reject it, reset it, rename you, or hide you from the stream overlay.
-
-## On stream
-
-When the stream overlay is on, your avatar, name and messages in the call's chat can appear on a livestream that anyone can watch. Mods can mute Together or switch its voice features off at any time.
+Only upload avatars and choose names that you have the right to use and that follow the server's rules. Mods check every upload before it's shown, and can reject it, reset it or rename you.
 
 ## No guarantees
 
